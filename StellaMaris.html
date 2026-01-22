@@ -1,0 +1,274 @@
+StellaMaris Capital
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StellaMaris Capital | Capital Management</title>
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#0A192F',
+                        silver: '#C0C0C0',
+                        silverHover: '#e0e0e0'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0A192F;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .transition-opacity {
+            transition: opacity 0.5s ease-in-out;
+        }
+        .lang-active {
+            color: #C0C0C0;
+            font-weight: 500;
+        }
+        .lang-inactive {
+            color: #3b4e6b;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        .lang-inactive:hover {
+            color: #ffffff;
+        }
+        /* Minimalist Form Styles */
+        .form-input {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(192, 192, 192, 0.3);
+            padding: 1.25rem 0;
+            width: 100%;
+            outline: none;
+            transition: border-color 0.4s;
+            color: white;
+            border-radius: 0;
+        }
+        .form-input:focus {
+            border-bottom: 1px solid #C0C0C0;
+        }
+        .form-input::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 px-8 md:px-16 py-10 flex justify-between items-center backdrop-blur-sm bg-midnight/50">
+        <div class="font-serif text-xl tracking-[0.2em] text-white uppercase">
+            StellaMaris Capital
+        </div>
+        <div class="flex items-center space-x-4 text-xs tracking-widest uppercase">
+            <span id="btn-en" onclick="setLanguage('en')" class="lang-active">EN</span>
+            <span class="text-gray-800">|</span>
+            <span id="btn-es" onclick="setLanguage('es')" class="lang-inactive">ES</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-6">
+        
+        <!-- Hero Section -->
+        <section class="min-h-screen flex flex-col justify-center items-center text-center space-y-12">
+            <div class="w-[1px] h-24 bg-silver/40 mb-4"></div>
+            <div>
+                <h1 class="font-serif text-5xl md:text-8xl tracking-tight text-white mb-6">
+                    StellaMaris Capital
+                </h1>
+                <p id="hero-subtitle" class="font-sans text-silver tracking-[0.4em] text-[10px] md:text-xs uppercase transition-opacity">
+                    Private Capital Management | Republic of Panama
+                </p>
+            </div>
+            <div class="pt-12">
+                <a href="#about" class="text-gray-500 hover:text-silver transition-colors duration-500">
+                    <svg class="w-6 h-6 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="py-40 flex justify-center border-t border-white/5">
+            <div class="max-w-4xl text-center">
+                <h2 id="mission-label" class="text-[10px] uppercase tracking-[0.5em] text-gray-500 mb-12 transition-opacity">Strategic Mandate</h2>
+                <blockquote id="mission-text" class="font-serif text-3xl md:text-6xl italic text-gray-100 leading-[1.1] transition-opacity">
+                    "Asset preservation and US investment management."
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-64 grid lg:grid-cols-2 gap-32 items-start border-t border-white/5">
+            <div class="space-y-10">
+                <h3 id="about-label" class="text-[10px] uppercase tracking-[0.5em] text-silver transition-opacity">Private Protection</h3>
+                <h4 id="about-heading" class="font-serif text-4xl md:text-6xl text-white leading-tight transition-opacity">
+                    Portfolio Management
+                </h4>
+            </div>
+            <div class="space-y-12 text-gray-400 font-light leading-relaxed text-xl">
+                <p id="about-text" class="transition-opacity">
+                    StellaMaris Capital focuses on the active management of North American financial interests and private holdings. We utilize a secure framework to manage diversified portfolios, prioritizing long-term capital preservation and risk-adjusted growth.
+                </p>
+                <div class="flex items-center space-x-4">
+                    <div class="h-[1px] w-12 bg-silver"></div>
+                    <span class="text-[9px] uppercase tracking-[0.3em] text-gray-500 italic">Headquartered in Panama</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="py-40 border-t border-white/10">
+            <div class="grid lg:grid-cols-2 gap-32">
+                <!-- Info -->
+                <div class="space-y-20">
+                    <div>
+                        <h2 id="contact-label" class="text-[10px] uppercase tracking-[0.5em] text-silver mb-12 transition-opacity">Inquiries</h2>
+                        <h3 id="contact-heading" class="font-serif text-4xl md:text-6xl text-white mb-16 transition-opacity">Corporate Presence</h3>
+                    </div>
+                    
+                    <div class="space-y-12">
+                        <div class="group">
+                            <span class="text-[9px] uppercase tracking-widest text-gray-600 block mb-2">Direct Line</span>
+                            <a href="tel:+5073900771" class="text-3xl font-serif text-gray-200 hover:text-silver transition-all duration-500 block">+507 390-0771</a>
+                        </div>
+                        
+                        <div>
+                            <span class="text-[9px] uppercase tracking-widest text-gray-600 block mb-2">Corporate Headquarters</span>
+                            <address class="not-italic text-lg leading-loose text-gray-400 font-light">
+                                Tower Bank Financial Center, Piso 27,<br>
+                                Oficina 27A, Panama City,<br>
+                                Republic of Panama.
+                            </address>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="pt-4">
+                    <form action="https://formsubmit.co/corp@spoongi.xyz" method="POST" class="space-y-12">
+                        <input type="hidden" name="_next" value="https://stellamariscapital.com">
+                        <input type="hidden" name="_subject" value="New Inquiry: StellaMaris Capital">
+                        
+                        <div>
+                            <input type="text" name="name" id="form-name" placeholder="Full Name" required class="form-input">
+                        </div>
+                        <div>
+                            <input type="email" name="email" id="form-email" placeholder="Professional Email" required class="form-input">
+                        </div>
+                        <div>
+                            <textarea name="message" id="form-message" rows="4" placeholder="Your Message" required class="form-input"></textarea>
+                        </div>
+                        
+                        <div class="pt-8">
+                            <button id="form-submit" type="submit" class="group relative px-16 py-5 bg-silver text-midnight text-[10px] font-bold uppercase tracking-[0.3em] overflow-hidden transition-all duration-500 hover:shadow-[0_0_30px_rgba(192,192,192,0.2)]">
+                                <span class="relative z-10 transition-colors group-hover:text-midnight duration-500">Submit Request</span>
+                                <div class="absolute inset-0 bg-white translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="pb-20 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="font-serif text-sm tracking-widest opacity-40 uppercase">StellaMaris Capital</div>
+            <div class="text-[9px] tracking-[0.5em] text-gray-600 uppercase">© 2024 StellaMaris Capital • Private Assets</div>
+            <div class="text-[9px] tracking-[0.5em] text-gray-700 uppercase">Republic of Panama</div>
+        </footer>
+
+    </main>
+
+    <script>
+        const translations = {
+            en: {
+                heroSubtitle: "Private Capital Management | Republic of Panama",
+                missionLabel: "Strategic Mandate",
+                missionText: "\"Asset preservation and US investment management.\"",
+                aboutLabel: "Private Protection",
+                aboutHeading: "Portfolio Management",
+                aboutText: "StellaMaris Capital focuses on the active management of North American financial interests and private holdings. We utilize a secure framework to manage diversified portfolios, prioritizing long-term capital preservation and risk-adjusted growth.",
+                contactLabel: "Inquiries",
+                contactHeading: "Corporate Presence",
+                formName: "Full Name",
+                formEmail: "Professional Email",
+                formMessage: "Your Message",
+                formSubmit: "Submit Request"
+            },
+            es: {
+                heroSubtitle: "Gestión Privada de Capital | República de Panamá",
+                missionLabel: "Mandato Estratégico",
+                missionText: "\"Preservación de activos y gestión de inversiones en EE. UU.\"",
+                aboutLabel: "Protección Privada",
+                aboutHeading: "Gestión de Portafolio",
+                aboutText: "StellaMaris Capital se enfoca en la gestión activa de intereses financieros norteamericanos y tenencias privadas. Utilizamos un marco seguro para gestionar carteras diversificadas, priorizando la preservación del capital a largo plazo y el crecimiento ajustado al riesgo.",
+                contactLabel: "Consultas",
+                contactHeading: "Presencia Corporativa",
+                formName: "Nombre Completo",
+                formEmail: "Correo Profesional",
+                formMessage: "Su Mensaje",
+                formSubmit: "Enviar Solicitud"
+            }
+        };
+
+        function setLanguage(lang) {
+            const t = translations[lang];
+            const contentElements = document.querySelectorAll('.transition-opacity');
+            
+            contentElements.forEach(el => el.style.opacity = '0');
+
+            setTimeout(() => {
+                document.getElementById('hero-subtitle').textContent = t.heroSubtitle;
+                document.getElementById('mission-label').textContent = t.missionLabel;
+                document.getElementById('mission-text').textContent = t.missionText;
+                document.getElementById('about-label').textContent = t.aboutLabel;
+                document.getElementById('about-heading').textContent = t.aboutHeading;
+                document.getElementById('about-text').textContent = t.aboutText;
+                document.getElementById('contact-label').textContent = t.contactLabel;
+                document.getElementById('contact-heading').textContent = t.contactHeading;
+                
+                document.getElementById('form-name').placeholder = t.formName;
+                document.getElementById('form-email').placeholder = t.formEmail;
+                document.getElementById('form-message').placeholder = t.formMessage;
+                document.querySelector('#form-submit span').textContent = t.formSubmit;
+
+                contentElements.forEach(el => el.style.opacity = '1');
+            }, 500);
+
+            const btnEn = document.getElementById('btn-en');
+            const btnEs = document.getElementById('btn-es');
+            
+            if (lang === 'en') {
+                btnEn.className = 'lang-active';
+                btnEs.className = 'lang-inactive';
+            } else {
+                btnEn.className = 'lang-inactive';
+                btnEs.className = 'lang-active';
+            }
+        }
+    </script>
+</body>
+</html>
+
+https://gemini.google.com/share/14ce6f5b618d 
